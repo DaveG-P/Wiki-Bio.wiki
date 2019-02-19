@@ -1,17 +1,17 @@
 # Welcome to my Wiki-Bio!          
 
-### Please check out my "Who is David?" page a F-A-Q. I interviewd myself.                
+### Please check out my "Who is David?" page an F-A-Q. I interviewed myself.                
        
-My name is David I am an aspiring Data Artist and I love to merge data, research, and art into one thing.              
-I am obsessed about applying my research experience in decision-making and neuroscience to the world of Data Science.        
-I am currently working on many projects and deciding on which Graduate Schools to attend to earn a MSc in Data Science.
+My name is David and I am an aspiring Data Artist.           
+I love to merge data, research, and art to explore, learn, and understand how our beautiful world works.                      
+I am currently working on many projects and deciding on which Graduate Schools to attend to earn an MSc. in Data Science.
 So please stay tuned.
 
-Thank you for checking my GitHub out.
+Thank you for checking out my GitHub. 
 
 I hope you have an amazing day!
 
-Best, 
+Sincerely, 
 
 
 David
