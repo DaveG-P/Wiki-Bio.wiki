@@ -1,6 +1,6 @@
 # Welcome to my Wiki-Bio!          
-
-### Please check out my "Who is David?" page an F-A-Q. I interviewed myself.                
+### You made it!             
+### Please check out my "Who is David?" page an F-A-Q. I interviewed myself. -->             
        
 My name is David and I am an aspiring Data Artist.           
 I love to merge data, research, and art to explore, learn, and understand how our beautiful world works.                      
