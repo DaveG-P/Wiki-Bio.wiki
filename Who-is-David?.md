@@ -1,7 +1,8 @@
 ### Who is David and where are you from?
 My full name is David Esteban Gonzalez y Plata Alvarez Suarez de Bogota                                                      
-(That how my culture likes to give names: First, Middle, Paternal, Maternal, Grandparents (Male Female) and where you're from).                            
-Bogota born, Miami native, now based in Berkeley California (Bay Area). Even though I moved to Miami when I was 5 I still held on to my Colombian (Not Col-U-mbia) roots. I speak Spanish with the rolo accent. English with a Miami accent, and perfecting my French with the Toulouse accent.                         
+(That how my culture likes to give names: First, Middle, Paternal, Maternal, Grandparents (Male Female) and where you're from).    
+But please I insist that we go with David.                                         
+A proud Colombian from the capital city of Bogota D.C, American native to Miami, now a proud Californian based in Berkeley (Bay Area). Even though I moved to Miami when I was 5 I still held on strongly to my Colombian (Not Col-U-mbia) roots; thus growing up with two cultures. I speak Spanish with the rolo accent. English with a Miami accent, and perfecting my French with the Toulouse accent.                         
 ### What did you study and why?
 I originally intended to study my first love Art, Art History and Philosophy but life is funny. I ended up studying cognitive neuropsychology focused on decision making and mental illness. It was through Art that I decided to follow an academic path because I found it fascinating in how each artist had a different way of expressing themselves. This drove my curiosity enough to pursue a field where I can ask questions.              
 But once again life is funny. Disillusioned with academia it was through this world I discovered and fell in love with data, stats, and research. Realising that I could apply these experiences and be creative in Data Science I again decided to change career plans. Soon I enrolled and completed a data analytics/science program and thus began my first step into this new world.
@@ -49,6 +50,13 @@ Owl: Observant & Intelligent. Understand the unknown through observation & Explo
 
 ### What do you love to talk about?
 I love to talk about Art, Photography, Psychology, Culture, Philosophy, Neuroscience, History, and definitely Music.
+
+### Whare are your favourite sports and sports teams?           
+Futbol (Soccer): I have a huge PASSION for Atletico de Madrid (Aupa Atleti!!) ever since I lived in Madrid.      
+of course my country (Los Cafeteros), MLS: Inter Miami.                
+Rugby: South Sydney Rabbitohs.                
+Olympic Volleyball                   
+Basketball: The Miami Heat & Golden State Warriors.
 
 ### What do you like to listen to?
 I listen to a lot of indie, trip-hop, hip-hop, Tech-house, Minimal and Ambient, Jazz/Jazz-Hop
